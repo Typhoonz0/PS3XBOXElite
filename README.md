@@ -1,5 +1,6 @@
 # PS3XBOXElite
-Lets you use new XBOX controllers on the PS3
+- Lets you use new XBOX controllers on the PS3
+- This only covers the xbox elite series 2 btw
 
 ## how to install
 - Download xpad.sprx from the releases tab
